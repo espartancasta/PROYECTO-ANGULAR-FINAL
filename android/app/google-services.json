@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "834704215618",
+    "project_id": "proyecto-angular-2025-enrique",
+    "storage_bucket": "proyecto-angular-2025-enrique.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:834704215618:android:690720a98d125cc0dc67db",
+        "android_client_info": {
+          "package_name": "com.example.flutter_final_playlist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbSGWoeGzrE9RKigT68GwQrR-u2T894mc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
